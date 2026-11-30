@@ -1,0 +1,29 @@
+# Local environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datasets, patient metadata, trained weights and generated outputs
+data/
+datasets/
+OCT_Dataset/
+outputs/
+checkpoints/
+*.xlsx
+*.xls
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.dcm
+*.pth
+*.pt
+*.joblib
+*.pkl
+*.npy
+*.npz
+*.zip
